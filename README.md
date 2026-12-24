@@ -1,5 +1,4 @@
 ## this is a huge wip, ok? ok.
 
-
-src="blob:chrome-untrusted://media-app/da70fff3-ed12-4e2e-9115-cef857fee0b8" alt=/><img width="1200" height="1084" alt="image" src="https://github.com/user-attachments/assets/97750e63-10cc-4dc8-8600-e5f50743a777" />
+<img width="1200" height="1084" alt="HZ7aAWpWIAABlMk-Photoroom" src="https://github.com/user-attachments/assets/1f262c41-76c8-477c-84d6-8af04c6e8c48" />
 
